@@ -5,12 +5,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-edugenes-dark.svg" />
-  <img src="./assets/banner-edugenes.svg" width="100%" alt="Eduardo Genes — desenvolvedor full stack — edugenes_" />
+  <img src="./assets/banner-edugenes.svg" width="100%" alt="edugenes: Eduardo Genes, desenvolvedor full stack · front-end e UX. Código com DNA de quem usa." />
 </picture>
 
 <br/><br/>
 
-> _Passei quatro anos entre auditorias, hotéis e planilhas antes de escrever código profissionalmente. Foi lá que aprendi o que bootcamp nenhum ensina: a pessoa do outro lado da tela está com pressa — e interface boa é a que respeita isso._
+> _Construo o produto inteiro, do dado à tela, e me demoro onde quem usa olha: na interface. A pessoa do outro lado da tela está com pressa, e interface boa é a que respeita isso._
 
 ### 01 — Trabalhos
 
@@ -19,13 +19,13 @@
 | **[W.VIANA Arquitetura](https://wvianaarquitetura.com.br)** | cliente real · no ar | `Next.js` | 2025 |
 | **Plataforma de ensino** | edtech multitenant · em produção em colégios pelo Brasil | `Angular` `Node` | 2025–26 |
 | **[Garimpeiro Genes](https://github.com/eduardogenes?tab=repositories)** | open source | `React` `TypeScript` | 2025 |
-| **[edugenes.dev](https://edugenes.dev)** | portfólio — onde tudo se conecta | `Next.js` | 2026 |
+| **[edugenes.dev](https://edugenes.dev)** | portfólio — onde tudo se conecta | `Astro` `TypeScript` | 2026 |
 
 ### 02 — Trajetória
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/trajetoria-dark.svg" />
-  <img src="./assets/trajetoria.svg" width="100%" alt="Trajetória: IMTS Group (atual), freelance, Nano Hotéis, Casa Civil — operação, dados e processo antes do código" />
+  <img src="./assets/trajetoria.svg" width="100%" alt="Trajetória: IMTS Group (atual), freelance, Nano Hotéis e Casa Civil." />
 </picture>
 
 ### 03 — Caixa de ferramentas
@@ -60,13 +60,13 @@ _Sem formulário — mensagem boa não merece morrer num inbox de formulário. M
 
 <br/>
 
-> _I spent four years across audits, hotels and spreadsheets before writing code professionally. That's where I learned what no bootcamp teaches: the person on the other side of the screen is in a hurry — a good interface respects that._
+> _I build the whole product, from data to screen, and take my time where people actually look: the interface. The person on the other side of the screen is in a hurry, and a good interface respects that._
 
 **01 — Work** — [W.VIANA Architecture](https://wvianaarquitetura.com.br) (real client, live), a multitenant education platform in production at schools across Brazil, [Garimpeiro Genes](https://github.com/eduardogenes?tab=repositories) (open source) and [edugenes.dev](https://edugenes.dev).
 
-**02 — Journey** — Full Stack Developer at IMTS Group (2025 →), freelance web developer, and before code: revenue management, fiscal auditing, sales and hospitality. Operations, data and process before code — it became an edge.
+**02 — Journey** — Full Stack Developer at IMTS Group (2025 →) and freelance web developer (2025 →). Before that, public-sector auditing and hotel revenue management, where I shipped my first production code: a booking-calculation tool for the team.
 
-**03 — Toolbox** — `React` `TypeScript` `Angular` `Next.js` `Tailwind` `Node` `Python` `MySQL` `Supabase` `AWS` · AWS Cloud Practitioner '25 · graduating Jul 2026 · English C1.
+**03 — Toolbox** — `React` `TypeScript` `Angular` `Next.js` `Tailwind` `Node` `Python` `MySQL` `Supabase` `AWS` · AWS Cloud Practitioner '25 · Systems Analysis & Development degree '26 · English C1.
 
 **04 — A year of commits** — two accounts, one code: the calendar above sums daily contributions from @eduardogenes (personal) and @eduardogenes-imts (work), rebuilt daily by a github action.
 
@@ -76,4 +76,4 @@ _Sem formulário — mensagem boa não merece morrer num inbox de formulário. M
 
 <br/>
 
-<div align="center"><sub><code>// perfil — rev. 06/2026 · fortaleza, ce · feito à mão, sem template</code></sub></div>
+<div align="center"><sub><code>// perfil — rev. 12/2026 · fortaleza, ce · feito à mão, sem template</code></sub></div>
